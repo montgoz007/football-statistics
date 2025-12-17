@@ -1,0 +1,11 @@
+# Core Data Science Libraries
+pandas>=2.0
+numpy>=1.20
+matplotlib>=3.5
+
+# Football-Specific Visualization
+mplsoccer>=1.2.0
+
+# Optional: For Network Analysis (though not fully utilized in the sample)
+# It's good practice to include it if you intend to expand the network analysis
+networkx>=2.5

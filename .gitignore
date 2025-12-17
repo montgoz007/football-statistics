@@ -1,0 +1,6 @@
+# .gitignore — ignore comovenv folder
+/comovenv/
+
+# If already tracked, untrack with:
+# git rm -r --cached comovenv
+# git commit -m "Ignore comovenv folder"
